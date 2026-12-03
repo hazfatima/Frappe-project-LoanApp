@@ -1,6 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
+ "autoname": "=  format:LOAN-{#####}",
  "creation": "2026-12-03 18:12:27.790798",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -10,6 +11,7 @@
   "email",
   "loan_amount",
   "interest_rate",
+  "column_break_szbu",
   "tenure_months",
   "status",
   "monthly_emi",
@@ -73,15 +75,20 @@
    "in_list_view": 1,
    "label": "Tenure (Months)",
    "reqd": 1
+  },
+  {
+   "fieldname": "column_break_szbu",
+   "fieldtype": "Column Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-03 18:31:11.226952",
+ "modified": "2026-12-03 18:39:31.530934",
  "modified_by": "Administrator",
  "module": "Loan App",
  "name": "Loan Application",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
