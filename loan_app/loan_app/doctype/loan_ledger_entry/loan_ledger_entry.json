@@ -23,18 +23,21 @@
   {
    "fieldname": "loan_application",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Loan Application",
    "options": "Loan Application"
   },
   {
    "fieldname": "account",
    "fieldtype": "Select",
+   "in_list_view": 1,
    "label": "Account",
    "options": "Loan Receivable\nCash\nInterest Income"
   },
   {
    "fieldname": "debit",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Debit"
   },
   {
@@ -44,6 +47,7 @@
   {
    "fieldname": "credit",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Credit"
   },
   {
@@ -61,7 +65,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-03 18:49:45.949915",
+ "modified": "2026-12-03 19:18:41.961461",
  "modified_by": "Administrator",
  "module": "Loan App",
  "name": "Loan Ledger Entry",
